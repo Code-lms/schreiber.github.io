@@ -1,2 +1,2 @@
-# schreiber.github.io
+# schreiber
 Portfolio Projekt
